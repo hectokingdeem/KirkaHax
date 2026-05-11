@@ -12,7 +12,7 @@
 3. **Run .exe** file from the extracted folder
 4. Launch Kirka.io and enjoy enhanced gameplay
 
-## ✨ Premium Features 2026
+## ✨ Premium Features 2026:
 
 ### 🎯 **Aimbot System**
 - **Smart Target Lock** with adjustable sensitivity
